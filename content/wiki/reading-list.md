@@ -4,8 +4,18 @@ title: Reading List
 
 ## 2026
 
+- [A Wall Is Also a Road](https://us.macmillan.com/books/9781250228031/awallisalsoaroad/), Annalee Newitz
+  - Start: 2026-12-27
+
+- [The Fellowship of the Ring](https://www.tolkienestate.com/writing/#thelordoftherings), J. R. R. Tolkien
+  - Start: 2026-12-21
+
+- [Atlas Shrugged](https://aynrand.org/novels/atlas-shrugged/), Ayn Rand
+  - Start: 2026-12-12
+
 - [The Ghost Brigades](https://us.macmillan.com/books/9781250359551/theghostbrigades/), John Scalzi
   - Start: 2026-09-18
+  - End: 2026-12-26
 
 - [Questions for a Soldier](https://subterraneanpress.com/questions-for-a-soldier-ebook-edition/), John Scalzi
   - Start: 2026-09-15
